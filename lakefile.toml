@@ -1,0 +1,20 @@
+name = "lean-template"
+version = "0.1.0"
+description = "Gated Lean starter template (placeholder)"
+defaultTargets = ["LeanTemplate"]
+testDriver = "test"
+lintDriver = "batteries/runLinter"
+lintDriverArgs = ["LeanTemplate"]
+
+[[require]]
+name = "batteries"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "LeanTemplate"
+
+[[lean_exe]]
+name = "test"
+srcDir = "Test"
+root = "Basic"
