@@ -1,4 +1,13 @@
 import LeanTemplate.Basic
+import LeanTemplate.SecretsCore
+import LeanTemplate.SecretsPort
+import LeanTemplate.EnvFileSecrets
+import LeanTemplate.VaultShapeSecrets
+import LeanTemplate.Cli
+import LeanTemplate.Composition
 
-/-! `lean-lib` root: re-exports the pure core. No `Main`, no I/O, no imports
-    beyond Lean core and Batteries. -/
+/-! `lean-lib` root. Hexagonal layout:
+    core `LeanTemplate.Basic`, `LeanTemplate.SecretsCore` (pure);
+    port `LeanTemplate.SecretsPort`;
+    adapters `LeanTemplate.EnvFileSecrets`, `LeanTemplate.VaultShapeSecrets`, inbound `LeanTemplate.Cli`;
+    composition `LeanTemplate.Composition` (the only module that reads the environment). -/

@@ -1,7 +1,7 @@
 name = "lean-template"
 version = "0.1.0"
 description = "Gated Lean starter template (placeholder)"
-defaultTargets = ["LeanTemplate"]
+defaultTargets = ["LeanTemplate", "lean_template"]
 testDriver = "test"
 lintDriver = "batteries/runLinter"
 lintDriverArgs = ["LeanTemplate"]
@@ -18,3 +18,7 @@ name = "LeanTemplate"
 name = "test"
 srcDir = "Test"
 root = "Basic"
+
+[[lean_exe]]
+name = "lean_template"
+root = "Main"

@@ -1,0 +1,14 @@
+{
+  "secret/app": {
+    "data": {
+      "data": { "api_token": "example-token-not-real" },
+      "metadata": { "version": 1 }
+    }
+  },
+  "secret/admin": {
+    "data": {
+      "data": { "root_token": "example-admin-not-real" },
+      "metadata": { "version": 1 }
+    }
+  }
+}
