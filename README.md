@@ -13,8 +13,8 @@ lake test       # all tiers (see Tests)
 lake lint
 ```
 
-Toolchain: `leanprover/lean4:v4.36.0` (must match `lake --version` Lean).
-Dependency: `batteries` pinned at rev `v4.36.0` (exact commit locked in
+Toolchain: `leanprover/lean4:v4.37.1` (must match `lake --version` Lean).
+Dependency: `batteries` pinned at rev `v4.37.0` (exact commit locked in
 `lake-manifest.json`).
 
 ## Run
